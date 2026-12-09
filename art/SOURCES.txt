@@ -1,0 +1,21 @@
+0x72 DungeonTileset II 1.7
+Art by 0x72 (Robert), under CC0 1.0 Universal.
+https://0x72.itch.io/dungeontileset-ii
+https://creativecommons.org/publicdomain/zero/1.0/
+Source mirror: https://github.com/marceloferreira357/bun-crawler-client/tree/main/public/sprites/0x72_DungeonTilesetII_v1.7
+Used for the knight, lizard, and stone tiles. Frames are recolored and repacked.
+
+pixelfx Sword Slash and Hit Spark
+https://github.com/patch-gg/pixelfx
+https://pixelfx.io/effects/melee/sword-slash/
+https://pixelfx.io/effects/impacts/hit-spark/
+MIT. See pixelfx-LICENSE.txt and pixelfx-NOTICE.md.
+Selected frames are repacked, with an additional warm palette for the orange slash.
+
+16x16 Puny Dungeon Tileset by Shade
+https://opengameart.org/content/16x16-puny-dungeon-tileset
+CC0. Selected tiles, portal and torch frames are recolored and repacked.
+
+Futuristic Health Bar by CharlExMachina
+https://opengameart.org/content/futuristic-health-bar
+CC0. Frame and fill textures are cropped and recolored for the mirrored HUD.

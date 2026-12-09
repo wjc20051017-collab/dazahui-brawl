@@ -1,0 +1,181 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://character_select.gd" id="1_select"]
+[ext_resource type="Theme" path="res://menu_theme.tres" id="2_theme"]
+[ext_resource type="Script" path="res://pixel_art_preview.gd" id="3_preview"]
+
+[node name="CharacterSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_select")
+
+[node name="Heading" type="Label" parent="."]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 5.0
+offset_right = 198.0
+offset_bottom = 44.0
+theme_override_font_sizes/font_size = 26
+theme_override_colors/font_color = Color(0.91, 0.95, 1, 1)
+text = "角色"
+
+[node name="LockedPick" type="Label" parent="."]
+layout_mode = 0
+offset_left = 445.0
+offset_top = 9.0
+offset_right = 622.0
+offset_bottom = 41.0
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.52, 0.79, 1, 1)
+horizontal_alignment = 2
+
+[node name="CpuDifficulty" type="OptionButton" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 470.0
+offset_top = 7.0
+offset_right = 622.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 14
+mouse_default_cursor_shape = 2
+
+[node name="CardList" type="ScrollContainer" parent="."]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 283.0
+offset_right = 446.0
+offset_bottom = 343.0
+follow_focus = true
+vertical_scroll_mode = 0
+
+[node name="Cards" type="HBoxContainer" parent="CardList"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 6
+
+[node name="Form" type="Button" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 117.0
+offset_top = 241.0
+offset_right = 240.0
+offset_bottom = 267.0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 11
+
+[node name="Preview" type="Control" parent="."]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 54.0
+offset_right = 160.0
+offset_bottom = 238.0
+mouse_force_pass_scroll_events = false
+script = ExtResource("3_preview")
+
+[node name="PreviewName" type="Label" parent="."]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 7.0
+offset_right = 328.0
+offset_bottom = 43.0
+theme_override_font_sizes/font_size = 22
+
+[node name="Role" type="Label" parent="."]
+offset_left = 30.0
+offset_top = 243.0
+offset_right = 113.0
+offset_bottom = 265.0
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.74, 0.80, 0.87, 1)
+
+[node name="Health" type="Label" parent="."]
+offset_left = 325.0
+offset_top = 10.0
+offset_right = 415.0
+offset_bottom = 40.0
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.74, 0.80, 0.87, 1)
+
+[node name="BodyCaption" type="Label" parent="."]
+offset_left = 164.0
+offset_top = 128.0
+offset_right = 241.0
+offset_bottom = 147.0
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.74, 0.80, 0.87, 1)
+horizontal_alignment = 1
+text = "局内"
+
+[node name="BodyPreview" type="Control" parent="."]
+offset_left = 164.0
+offset_top = 147.0
+offset_right = 241.0
+offset_bottom = 235.0
+mouse_force_pass_scroll_events = false
+script = ExtResource("3_preview")
+
+[node name="ZoomHint" type="Label" parent="."]
+offset_left = 457.0
+offset_top = 285.0
+offset_right = 622.0
+offset_bottom = 306.0
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.74, 0.80, 0.87, 1)
+text = "在图上滚动鼠标滚轮缩放"
+
+[node name="GuideTitle" type="Label" parent="."]
+offset_left = 276.0
+offset_top = 53.0
+offset_right = 411.0
+offset_bottom = 78.0
+theme_override_font_sizes/font_size = 16
+text = "技能与按键"
+
+[node name="Movement" type="Label" parent="."]
+offset_left = 440.0
+offset_top = 56.0
+offset_right = 609.0
+offset_bottom = 76.0
+horizontal_alignment = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.74, 0.80, 0.87, 1)
+
+[node name="SkillRows" type="Control" parent="."]
+offset_left = 266.0
+offset_top = 80.0
+offset_right = 614.0
+offset_bottom = 270.0
+
+[node name="KeySide" type="Button" parent="."]
+visible = false
+offset_left = 479.0
+offset_top = 10.0
+offset_right = 622.0
+offset_bottom = 40.0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 13
+
+[node name="Back" type="Button" parent="."]
+layout_mode = 0
+offset_left = 456.0
+offset_top = 313.0
+offset_right = 535.0
+offset_bottom = 343.0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 11
+text = "返回  Esc"
+
+[node name="Confirm" type="Button" parent="."]
+layout_mode = 0
+offset_left = 541.0
+offset_top = 313.0
+offset_right = 622.0
+offset_bottom = 343.0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 12
+text = "确认"

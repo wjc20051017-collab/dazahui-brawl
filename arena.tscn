@@ -1,0 +1,145 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://arena_floor.gd" id="1_floor"]
+[ext_resource type="Texture2D" path="res://art/puny-arena-decor.png" id="2_27ga2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sbb53"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pbtuc"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yokb4"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_35c7g"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_n068f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sbb53")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pbtuc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yokb4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_35c7g")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8a64"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvldv"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(16, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nb1nt"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(32, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u834y"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(48, 32, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w3v2p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8a64")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvldv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nb1nt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u834y")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1s3fb"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1pekq"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ffcej"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3vubs"]
+atlas = ExtResource("2_27ga2")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6p4q2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1s3fb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1pekq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ffcej")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3vubs")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[node name="Arena" type="Node2D" unique_id=1515559458]
+script = ExtResource("1_floor")
+
+[node name="BlueGate" type="AnimatedSprite2D" parent="." unique_id=198850982]
+position = Vector2(9, 190)
+sprite_frames = SubResource("SpriteFrames_n068f")
+autoplay = "default"
+
+[node name="OrangeGate" type="AnimatedSprite2D" parent="." unique_id=683698034]
+position = Vector2(631, 190)
+sprite_frames = SubResource("SpriteFrames_w3v2p")
+autoplay = "default"
+
+[node name="Torch104" type="AnimatedSprite2D" parent="." unique_id=790421425]
+position = Vector2(104, 58)
+sprite_frames = SubResource("SpriteFrames_6p4q2")
+autoplay = "default"
+
+[node name="Torch224" type="AnimatedSprite2D" parent="." unique_id=890651694]
+position = Vector2(224, 58)
+sprite_frames = SubResource("SpriteFrames_6p4q2")
+autoplay = "default"
+
+[node name="Torch416" type="AnimatedSprite2D" parent="." unique_id=891645411]
+position = Vector2(416, 58)
+sprite_frames = SubResource("SpriteFrames_6p4q2")
+autoplay = "default"
+
+[node name="Torch536" type="AnimatedSprite2D" parent="." unique_id=1858292282]
+position = Vector2(536, 58)
+sprite_frames = SubResource("SpriteFrames_6p4q2")
+autoplay = "default"

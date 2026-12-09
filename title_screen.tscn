@@ -1,0 +1,132 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://title_screen.gd" id="1_title"]
+[ext_resource type="Theme" path="res://menu_theme.tres" id="2_theme"]
+
+[node name="TitleScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_title")
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 22.0
+offset_right = 227.0
+offset_bottom = 80.0
+theme_override_colors/font_color = Color(0.99, 0.92, 0.81, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.05, 0.1, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 40
+text = "大杂烩乱斗"
+
+[node name="NetworkLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 224.0
+offset_right = 225.0
+offset_bottom = 247.0
+theme_override_colors/font_color = Color(0.79, 0.70, 0.58, 1)
+theme_override_font_sizes/font_size = 13
+text = "局域网联机"
+
+[node name="Local" type="Button" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 91.0
+offset_right = 225.0
+offset_bottom = 119.0
+focus_next = NodePath("../VersusAI")
+focus_previous = NodePath("../TeamLan")
+mouse_default_cursor_shape = 2
+text = "本地 1v1"
+alignment = 0
+
+[node name="VersusAI" type="Button" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 123.0
+offset_right = 225.0
+offset_bottom = 151.0
+focus_next = NodePath("../Training")
+focus_previous = NodePath("../Local")
+mouse_default_cursor_shape = 2
+text = "人机对战"
+alignment = 0
+
+[node name="Training" type="Button" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 155.0
+offset_right = 225.0
+offset_bottom = 183.0
+focus_next = NodePath("../Roster")
+focus_previous = NodePath("../VersusAI")
+mouse_default_cursor_shape = 2
+text = "训练营"
+alignment = 0
+
+[node name="Roster" type="Button" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 187.0
+offset_right = 225.0
+offset_bottom = 215.0
+focus_next = NodePath("../Lan")
+focus_previous = NodePath("../Training")
+mouse_default_cursor_shape = 2
+text = "角色图鉴"
+alignment = 0
+
+[node name="Lan" type="Button" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 250.0
+offset_right = 119.0
+offset_bottom = 280.0
+focus_next = NodePath("../TeamDuo")
+focus_previous = NodePath("../Roster")
+mouse_default_cursor_shape = 2
+text = "1v1"
+alignment = 1
+
+[node name="TeamDuo" type="Button" parent="."]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 250.0
+offset_right = 225.0
+offset_bottom = 280.0
+focus_next = NodePath("../TeamTrio")
+focus_previous = NodePath("../Lan")
+mouse_default_cursor_shape = 2
+text = "2v2"
+alignment = 1
+
+[node name="TeamTrio" type="Button" parent="."]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 286.0
+offset_right = 119.0
+offset_bottom = 316.0
+focus_next = NodePath("../TeamLan")
+focus_previous = NodePath("../TeamDuo")
+mouse_default_cursor_shape = 2
+text = "3v3"
+alignment = 1
+
+[node name="TeamLan" type="Button" parent="."]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 286.0
+offset_right = 225.0
+offset_bottom = 316.0
+focus_next = NodePath("../Local")
+focus_previous = NodePath("../TeamTrio")
+mouse_default_cursor_shape = 2
+text = "4v4"
+alignment = 1

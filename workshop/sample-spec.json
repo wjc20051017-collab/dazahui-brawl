@@ -1,0 +1,36 @@
+{
+  "id": "wind_demo",
+  "name": "风行（工坊示例）",
+  "role": "追踪风刃 · 位移控场",
+  "max_health": 100,
+  "color": "#78e6d1",
+  "moves": [
+    {
+      "name": "风刃",
+      "description": "发射一枚追踪风刃，命中造成 6 点伤害，可被障碍挡下。",
+      "cooldown": 0.68,
+      "actions": [{ "kind": "projectile", "at": 0, "damage": 6, "reach": 245, "speed": 320, "homing": true }]
+    },
+    {
+      "name": "切风",
+      "description": "沿面朝方向冲刺 80 像素，撞中造成 12 点伤害。",
+      "cooldown": 6,
+      "actions": [{ "kind": "dash", "at": 0, "damage": 12, "reach": 80 }]
+    },
+    {
+      "name": "回风",
+      "description": "恢复 8 点生命，并获得 12 点护盾，持续 3 秒。",
+      "cooldown": 8,
+      "actions": [
+        { "kind": "heal", "at": 0, "amount": 8 },
+        { "kind": "shield", "at": 0, "amount": 12, "duration": 3 }
+      ]
+    },
+    {
+      "name": "风眼",
+      "description": "预警 0.45 秒后，在周围 92 像素爆发，打 20 点并减速 30%，持续 2 秒。",
+      "cooldown": 18,
+      "actions": [{ "kind": "burst", "at": 0.45, "damage": 20, "radius": 92, "slow": 0.3, "slow_duration": 2 }]
+    }
+  ]
+}
