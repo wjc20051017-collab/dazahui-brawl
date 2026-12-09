@@ -1,0 +1,6 @@
+.godot/
+*.lnk
+dist/
+workshop/.build-*
+workshop/.catalog-*
+workshop/source-material/*.png
